@@ -4,14 +4,14 @@
 
     <url>
         <loc>https://puzzlechallengehub.com/</loc>
-        <lastmod>2026-11-4</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>daily</changefreq>
         <priority>1.0</priority>
     </url>
 
     <url>
         <loc>https://puzzlechallengehub.com/all-games</loc>
-        <lastmod>2026-11-4</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -25,84 +25,84 @@
 
     <url>
         <loc>https://puzzlechallengehub.com/collection</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/hexa</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/sort</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/screw</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/merge</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/jam</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/block</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/mahjong</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/match</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://puzzlechallengehub.com/collection/2048</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/tetris</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
 	
     <url>
         <loc>https://puzzlechallengehub.com/collection/solitaire</loc>
-        <lastmod>2026-09-04</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
